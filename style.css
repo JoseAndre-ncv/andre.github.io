@@ -1,0 +1,385 @@
+:root{
+    --primary:#112352;
+    --secondary:#EB5259;
+    --gradient:linear-gradient(135deg,#9836BA,#30123F,#DE4E59);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Urbanist', sans-serif;
+    background:var(--gradient);
+    color:white;
+}
+
+/* UTILIDADES */
+.container{
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+/* HEADER */
+#header{
+    position:sticky;
+    top:0;
+    background:rgba(17,35,82,0.95);
+    backdrop-filter:blur(6px);
+    z-index:1000;
+}
+
+.header-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo img{
+    height:45px;
+}
+
+.botoes-header a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    margin-left:25px;
+    transition:.3s;
+}
+
+.botoes-header a:hover{
+    color:#58D6D1;
+}
+
+.btn-header{
+    background:var(--secondary);
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+/* HERO */
+.hero{
+    padding:120px 0 80px;
+}
+
+.titulo-avanti{
+    font-size:64px;
+    font-weight:800;
+}
+
+.subt-avanti{
+    margin-top:20px;
+    font-size:22px;
+    max-width:700px;
+}
+
+/* CAPACITAÇÕES */
+.capacitacoes-titulo{
+    margin:80px 0 40px;
+    font-size:36px;
+}
+
+.capacita-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.capa{
+    background:rgba(255,255,255,0.08);
+    border-radius:24px;
+    padding:30px;
+    transition:.3s;
+}
+
+.capa:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+.saiba-mais{
+    margin-top:20px;
+    border:none;
+    background:var(--secondary);
+    color:white;
+    padding:12px 24px;
+    border-radius:30px;
+}
+
+/* SOBRE */
+.about-escola{
+    background:#E8EAED;
+    color:#1C2D5A;
+    padding:100px 20px;
+    text-align:center;
+    font-size:28px;
+}
+
+/* DESTAQUE */
+.about-destaque{
+    background:white;
+    padding:100px 0;
+    color:#1C2D5A;
+}
+
+.destaque-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+}
+
+.badge{
+    background:var(--secondary);
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+/* VÁ ALÉM */
+.va-alem{
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("assets/background.jpg");
+    background-size:cover;
+    padding:120px 0;
+}
+
+.va-alem h2{
+    font-size:56px;
+    max-width:700px;
+}
+
+.button-contato{
+    margin-top:40px;
+    padding:14px 80px;
+    border:none;
+    border-radius:30px;
+    background:var(--secondary);
+    color:white;
+    font-size:18px;
+}
+
+/* DEPOIMENTOS */
+.area-depoimento{
+    padding:100px 0;
+    background:linear-gradient(180deg, #4b176a 0%, #2b0b3f 100%);
+    color:#fff;
+}
+
+.text-vale{
+    text-align:center;
+    font-size:16px;
+    opacity:0.85;
+}
+
+.text-confira{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:60px;
+}
+
+/* GRID DE CARDS */
+.cards-depoimento{
+    display:flex;
+    gap:24px;
+    justify-content:space-between;
+    flex-wrap:nowrap;   /* 🔑 impede quebra de linha */
+}
+
+
+/* CARD */
+.depoimento{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:20px;
+
+    flex:1;             /* 🔑 todos ocupam espaço igual */
+    max-width:260px;    /* limite para não esticar demais */
+
+    text-align:center;
+    backdrop-filter:blur(6px);
+}
+
+
+/* VÍDEO */
+.video-box{
+    border-radius:14px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.video-box iframe{
+    width:100%;
+    height:160px;
+    border:none;
+}
+
+/* TEXTO */
+.citacao{
+    font-size:15px;
+    line-height:1.4;
+    opacity:0.9;
+    margin-bottom:20px;
+}
+
+.nome{
+    font-weight:700;
+    font-size:18px;
+}
+
+.profissao{
+    font-size:14px;
+    opacity:0.75;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1024px){
+    .depoimento{
+        width:260px;
+    }
+}
+
+@media (max-width: 1024px){
+    .cards-depoimento{
+        overflow-x:auto;
+        padding-bottom:10px;
+    }
+
+    .depoimento{
+        min-width:260px;
+    }
+}
+
+
+
+/* ==============================
+   DE MERCADO A GENTE ENTENDE
+============================== */
+
+.market-section{
+    background:#ffffff;
+    padding:120px 0 80px;
+    color:#1C2D5A;
+}
+
+.market-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+.market-hashtag{
+    color:#EB5259;
+    font-weight:800;
+    font-size:18px;
+    letter-spacing:1px;
+}
+
+.market-text h2{
+    font-size:56px;
+    line-height:1.1;
+    margin:20px 0;
+    font-weight:900;
+}
+
+.market-text p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:20px;
+    max-width:520px;
+}
+
+.market-logo{
+    margin-top:30px;
+    width:180px;
+}
+
+.market-image img{
+    width:100%;
+    border-radius:16px;
+    box-shadow:0 30px 60px rgba(0,0,0,0.25);
+}
+
+/* BADGES */
+.market-badges{
+    display:flex;
+    justify-content:flex-end;
+    gap:16px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.market-badges img{
+    height:90px;
+    object-fit:contain;
+}
+
+.market-image{
+    position:relative;
+}
+
+.market-photo{
+    width:100%;
+    border-radius:16px;
+    box-shadow:0 30px 60px rgba(0,0,0,0.25);
+}
+
+.market-badge-overlay{
+    position: absolute;
+    top: -14px;
+    left: -14px;
+
+    height: auto;
+    width: auto;
+
+    max-height: 120px;   /* controla tamanho sem distorcer */
+    max-width: 90px;
+
+    object-fit: contain; /* garante proporção */
+    display: block;
+
+    z-index: 5;
+    filter: drop-shadow(0 8px 16px rgba(0,0,0,0.35));
+}
+
+
+/* RESPONSIVO */
+@media (max-width: 900px){
+    .market-grid{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+
+    .market-badges{
+        justify-content:center;
+    }
+
+    .market-text h2{
+        font-size:42px;
+    }
+}
+
+/* FOOTER */
+#footer{
+    background:black;
+    padding:80px 0;
+}
+
+.footer-grid{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.logo-footer{
+    width:180px;
+}
